@@ -1,10 +1,16 @@
 # atlas-011-fm1-emu
 
-M-VAVE FM-1 pocket FM synth emulator running community firmwares unchanged
+**Pocket bell** · Design bell tones with operator feedback.
+
+![Atlas 011 Pocket bell CLAP editor with Ratio, Strike, Glass and Return controls](docs/screenshot.png)
+
+[More in FM and chiptune](https://github.com/offlineartisan/gedk-atlas#fm-and-chiptune) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [joakimeriksson/fm1-emu](https://github.com/joakimeriksson/fm1-emu) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — M-VAVE FM-1 pocket FM synth emulator running community firmwares unchanged
 
 ## Download (Linux & macOS CLAP)
 
